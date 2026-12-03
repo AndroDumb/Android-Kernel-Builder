@@ -111,7 +111,7 @@ jobs:
           rm -rf KernelSU drivers/kernelsu
 
           # get bakasu ksu
-          curl -LSs "https://raw.githubusercontent.com/Baka-SU/BakaSU/main/kernel/setup.sh" \
+          curl -LSs "https://raw.githubusercontent.com/AndroDumb/BakaSU/main/kernel/setup.sh" \
             | bash -s main
 
           echo "✅ KernelSU integrado con susfs"
