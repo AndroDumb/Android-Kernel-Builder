@@ -103,7 +103,8 @@ jobs:
           ARGS="$ARGS STRIP=llvm-strip"
           ARGS="$ARGS LD=ld.lld"
           ARGS="$ARGS LLVM_IAS=1"
-          ARGS="$ARGS HOSTCFLAGS=-fcf-protection=none"
+          ARGS="$ARGS HOSTCC=clang HOSTCXX=clang++"
+          ARGS="$ARGS HOSTCFLAGS=-fintegrated-as"
 
           echo "ARCH=arm64" >> $GITHUB_ENV
           echo "args=$ARGS" >> $GITHUB_OUTPUT
